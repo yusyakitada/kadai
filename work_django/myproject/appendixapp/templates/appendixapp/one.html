@@ -1,0 +1,11 @@
+<!-- 親テンプレート（base.html）を継承 -->
+{% extends 'appendixapp/base.html' %}
+
+<!-- base.htmlのtitleブロックを上書きし、ページタイトルを設定 -->
+{% block title %}one{% endblock %}
+
+<!-- base.htmlのcontentブロックを上書きして、独自の内容を追加 -->
+{% block content %}
+    <h2>これは「テンプレート1」の内容です。</h2>
+    <p>ここはbase.htmlの「content」ブロックを上書きしています。</p>
+{% endblock %}

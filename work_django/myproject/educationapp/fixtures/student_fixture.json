@@ -1,0 +1,47 @@
+[
+    {
+        "model": "educationapp.student",
+        "pk": 1,
+        "fields": {
+            "name": "木内　健太",
+            "age": 20,
+            "enrollment_date": "2023-04-01"
+        }
+    },
+    {
+        "model": "educationapp.student",
+        "pk": 2,
+        "fields": {
+            "name": "暖　日比生",
+            "age": 21,
+            "enrollment_date": "2023-04-02"
+        }
+    },
+    {
+        "model": "educationapp.student",
+        "pk": 3,
+        "fields": {
+            "name": "ハン′ター７’テー",
+            "age": 19,
+            "enrollment_date": "2023-04-03"
+        }
+    },
+    {
+        "model": "educationapp.student",
+        "pk": 4,
+        "fields": {
+            "name": "兵藤和月",
+            "age": 22,
+            "enrollment_date": "2023-04-04"
+        }
+    },
+    {
+        "model": "educationapp.student",
+        "pk": 5,
+        "fields": {
+            "name": "関口　しゅんえい",
+            "age": 20,
+            "enrollment_date": "2023-04-05"
+        }
+    }
+]

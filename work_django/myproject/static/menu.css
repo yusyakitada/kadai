@@ -1,0 +1,61 @@
+.menu-container {
+        display: grid;
+    grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        justify-items: center;
+        align-items: center;
+        margin-top: 50px;
+}
+
+.menu-item {
+        background-color: #ffffff;
+        color: #3498db;
+        padding: 20px;
+        border-radius: 8px;
+        text-decoration: none;
+        font-size: 1.2em;
+        font-weight: 500;
+        box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4);
+    transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 90%;
+        height: 100px;
+        text-align: center;
+}
+
+.menu-item:hover {
+        background-color: #3498db;
+        color: white;
+        transform: translateY(-5px);
+        box-shadow: 0 8px 12px rgba(0, 0, 0, 0.1);
+}
+
+.menu-item:active {
+        transform: translateY(-2px);
+}
+
+.menu-header {
+        text-align: center;
+        margin-bottom: 30px;
+}
+
+.logout-button {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 10px 15px;
+        background-color: #e74c3c;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: bold;
+        text-align: center;
+}
+
+.logout-button:hover {
+        background-color: #3498db;
+        color: white;
+}

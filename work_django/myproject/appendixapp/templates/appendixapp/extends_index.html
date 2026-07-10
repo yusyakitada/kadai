@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>テンプレートの継承 - Index</title>
+</head>
+<body>
+    <h1>「テンプレートの継承」学習ページ</h1>
+    <ul>
+        <!-- テンプレート1へのリンク -->
+        <li>
+            <a href="{% url 'extends_one' %}">
+                テンプレート1を表示
+            </a>
+        </li>
+        <!-- テンプレート2へのリンク -->
+        <li>
+            <a href="{% url 'extends_two' %}">
+                テンプレート2を表示
+            </a>
+        </li>
+        <!-- ページネーションの画面へのリンク -->
+        <li>
+            <a href="{% url 'sample_paginator' %}">ページネーションのサンプル</a>
+        </li>
+    </ul>
+    <hr>
+    <!-- メニュー画面に戻るリンク -->
+    <p>
+        <a href="{% url 'menu' %}">メニュー画面に戻る</a>
+    </p>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!-- 親テンプレート（base.html）を継承 -->
+{% extends 'appendixapp/base.html' %}
+
+<!-- base.htmlのtitleブロックを上書きし、ページタイトルを設定 -->
+{% block title %}pagination{% endblock %}
+
+<!-- base.htmlのcontentブロックを上書きして、独自の内容を追加 -->
+{% block content %}
+    <h2>ページネーションのサンプル</h2>
+    <!-- ▽▽▽▽▽ 一覧の表示 ▽▽▽▽▽ -->
+    <table border="1">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>名前</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for sample in page_obj %}
+            <tr>
+                <td>{{ sample.id }}</td>
+                <td>{{ sample.name }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+    <!-- △△△△△ 一覧の表示 △△△△△ -->
+    <hr>
+    <!-- ▽▽▽▽▽ ページリンクの表示 ▽▽▽▽▽ -->
+    <div>
+        {% if page_obj.has_previous %}
+            <a href="?page={{ page_obj.previous_page_number }}">
+                前のページ
+            </a>
+        {% endif %}
+
+        <span>現在のページ: {{ page_obj.number }}</span>
+
+        {% if page_obj.has_next %}
+            <a href="?page={{ page_obj.next_page_number }}">
+                次のページ
+            </a>
+        {% endif %}
+    </div>
+    <!-- △△△△△ ページリンクの表示 △△△△△ -->
+{% endblock %}
